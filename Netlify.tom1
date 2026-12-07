@@ -1,0 +1,10 @@
+[build]
+  command = "unzip -o Caro_Pay_This_Sin_Clave.zip -x netlify.toml && npm ci"
+  publish = "public"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
